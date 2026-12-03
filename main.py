@@ -9,7 +9,7 @@ import os
 
 LINE = ("The locals charge rent just to sleep indoors, the weather changes "
         "its mind hourly, and the 'fast food' took forty minutes. One star "
-        "\u2014 would not visit again, and the gift shop only sells magnets.")
+        "\u2014 would not visit again, and the gift shop only sells fridge magnets.")
 
 
 def main():
